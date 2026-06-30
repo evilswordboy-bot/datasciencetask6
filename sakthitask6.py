@@ -1,0 +1,15 @@
+import pandas as pd
+df=pd.read_csv(r"C:\Users\Sakthibalan\downloads\Telco_Customer_Churn.csv")
+print(df.head(13))
+print(df.columns.tolist())
+print("Total Customers:",len(df))
+print(df["Churn"].value_counts())
+print("Average Monthly Charges:",df["MonthlyCharges"].mean())
+print("Average Tenure :",df["tenure"].mean())
+print("\n Business Recommendations")
+print("1.Provide special offers to customers likely to churn.")
+print("2.Encourage customers to choose long-term cntracts.")
+print("3.Imporve customer support services.")
+print("4.Offer loyalty rewards for long_term customers.")
+print("5.Monitor customers with high monthly charges.")
+
